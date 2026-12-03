@@ -1,3 +1,5 @@
+<?php require_once __DIR__ . '/ejercicio04.php';; ?>
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -22,7 +24,7 @@
 
 
     <?php
-    function obtenerPrimos(int $numero): bool
+    /*function obtenerPrimos(int $numero): bool
     {
         if ($numero < 2) {
             return false;
@@ -35,7 +37,7 @@
         }
 
         return true;
-    }
+    }*/
 
     if (isset($_POST['numero'])) {
         $limite = $_POST['numero'];
