@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Operaciones PHP</title>
+</head>
+<body>
+
+<h1>Formulario de operaciones</h1>
+
+<form action="ejercicio2.php" method="POST">
+
+    <label>Código de operación:</label>
+    <input
+        type="text"
+        name="codigo"
+        placeholder="OP-1024"
+        pattern="[A-Z]{2}-[0-9]{4}"
+        required
+    >
+
+    <br><br>
+
+    <label>Número N:</label>
+    <input
+        type="number"
+        name="numero"
+        min="1"
+        max="20"
+        step="1"
+        required
+    >
+
+    <br><br>
+
+    <label>Selecciona una operación:</label>
+
+    <select name="operacion" required>
+        <option value="0">Selecciona una operación...</option>
+
+        <option value="1">
+            Suma de los primeros N números pares
+        </option>
+
+        <option value="2">
+            Potencia 2 elevado a N
+        </option>
+
+        <option value="3">
+            Comprobar si N es primo
+        </option>
+
+    </select>
+
+    <br><br>
+
+    <input type="submit" value="Calcular">
+
+</form>
+
+</body>
+</html>
